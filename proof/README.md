@@ -7,15 +7,15 @@ Only counts are published here. No job titles, companies, links or pay.
 | | |
 |---|---|
 | **Status** | Ran clean |
-| **When** | 2026-12-16 20:18:03 UTC |
-| **Took** | 16 min 56 s |
+| **When** | 2026-12-17 17:13:35 UTC |
+| **Took** | 17 min 0 s |
 | **Sources answering** | 10 of 10 |
-| **Employer job boards read** | 377 (plus 33 with nothing posted) |
-| **Listings fetched** | 18,858 |
-| **Kept after the hard rules** | 4,792 |
+| **Employer job boards read** | 378 (plus 32 with nothing posted) |
+| **Listings fetched** | 18,855 |
+| **Kept after the hard rules** | 4,816 |
 | **Test files passing** | 28 of 28 |
 | **Checks passing** | 960 |
 | **Python** | 3.12.16 |
-| **Run log** | [https://github.com/javierxelias-svg/careeros-public/actions/runs/49895089733](https://github.com/javierxelias-svg/careeros-public/actions/runs/49895089733) |
+| **Run log** | [https://github.com/javierxelias-svg/careeros-public/actions/runs/50110942081](https://github.com/javierxelias-svg/careeros-public/actions/runs/50110942081) |
 
 Machine-readable copy: [latest.json](latest.json).
