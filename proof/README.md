@@ -6,16 +6,12 @@ Only counts are published here. No job titles, companies, links or pay.
 
 | | |
 |---|---|
-| **Status** | Ran clean |
-| **When** | 2026-12-19 15:54:40 UTC |
-| **Took** | 16 min 51 s |
-| **Sources answering** | 10 of 10 |
-| **Employer job boards read** | 376 (plus 34 with nothing posted) |
-| **Listings fetched** | 18,690 |
-| **Kept after the hard rules** | 4,786 |
+| **Status** | FAILED: preflight check failed (network or config) |
+| **When** | 2026-12-20 16:09:54 UTC |
+| **Took** | 0 min 3 s |
 | **Test files passing** | 28 of 28 |
 | **Checks passing** | 960 |
 | **Python** | 3.12.16 |
-| **Run log** | [https://github.com/javierxelias-svg/careeros-public/actions/runs/50507632711](https://github.com/javierxelias-svg/careeros-public/actions/runs/50507632711) |
+| **Run log** | [https://github.com/javierxelias-svg/careeros-public/actions/runs/50648350284](https://github.com/javierxelias-svg/careeros-public/actions/runs/50648350284) |
 
 Machine-readable copy: [latest.json](latest.json).

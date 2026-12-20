@@ -1,16 +1,9 @@
 {
-  "status": "ok",
-  "reason": "",
-  "run_at_utc": "2026-12-19T15:54:40Z",
-  "duration_seconds": 1011,
-  "numbers": {
-    "sources_live": 10,
-    "sources_total": 10,
-    "boards_read": 376,
-    "boards_quiet": 34,
-    "listings_fetched": 18690,
-    "kept_after_filters": 4786
-  },
+  "status": "failed",
+  "reason": "preflight check failed (network or config)",
+  "run_at_utc": "2026-12-20T16:09:54Z",
+  "duration_seconds": 3,
+  "numbers": null,
   "tests": {
     "files_total": 28,
     "files_passed": 28,
@@ -18,5 +11,5 @@
     "checks_failed": 0
   },
   "python": "3.12.16",
-  "run_url": "https://github.com/javierxelias-svg/careeros-public/actions/runs/50507632711"
+  "run_url": "https://github.com/javierxelias-svg/careeros-public/actions/runs/50648350284"
 }
