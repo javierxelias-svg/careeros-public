@@ -1,15 +1,15 @@
 {
   "status": "ok",
   "reason": "",
-  "run_at_utc": "2026-12-25T17:47:03Z",
-  "duration_seconds": 810,
+  "run_at_utc": "2026-12-26T16:51:54Z",
+  "duration_seconds": 814,
   "numbers": {
     "sources_live": 10,
     "sources_total": 10,
     "boards_read": 371,
     "boards_quiet": 39,
-    "listings_fetched": 18024,
-    "kept_after_filters": 4307
+    "listings_fetched": 18023,
+    "kept_after_filters": 4304
   },
   "tests": {
     "files_total": 28,
@@ -18,5 +18,5 @@
     "checks_failed": 0
   },
   "python": "3.12.16",
-  "run_url": "https://github.com/javierxelias-svg/careeros-public/actions/runs/51824168287"
+  "run_url": "https://github.com/javierxelias-svg/careeros-public/actions/runs/51978200354"
 }
